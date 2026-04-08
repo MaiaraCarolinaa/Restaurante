@@ -1,3 +1,4 @@
 {
-    "java.debug.settings.onBuildFailureProceed": true
+    "java.debug.settings.onBuildFailureProceed": true,
+    "totvsLanguageServer.editor.linter.includes": "C:\\Users\\Usuário\\Documents\\Vscode_cooamat\\includes"
 }

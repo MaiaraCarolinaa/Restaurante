@@ -1,13 +1,13 @@
 import java.util.Scanner;
 
-public class sistemaRestaurante {
+public class SistemaRestaurante {
     private static final String LOGIN_CORRETO = "cliente";
     private static final String SENHA_CORRETA = "123";
 
     private final Scanner scanner;
     private final Carrinho carrinho;
 
-    public sistemaRestaurante() {
+    public SistemaRestaurante() {
         scanner = new Scanner(System.in);
         carrinho = new Carrinho();
     }

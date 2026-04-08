@@ -1,8 +1,8 @@
-public class Usuario {
+public class Cliente {
     private String login;
     private String senha;
 
-    public Usuario(String login, String senha) {
+    public Cliente(String login, String senha) {
         this.login = login;
         this.senha = senha;
     }
